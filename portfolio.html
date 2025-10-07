@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Portfólio Pessoal</title>
+</head>
+
+<body>
+
+    <nav class="navegação"> <!--Menu de navegação -->>
+        <ul class="menu"> <!--Lista-->
+            <li> <!--O que vai dentro da lista-->
+                <a href="#inicio" class="menu-link">Início</a>
+            </li>
+            <li>
+                <a href="#sobre" class="menu-link">Sobre</a>
+            </li>
+            <li>
+                <a href="#projetos" class="menu-link">Projetos</a>
+            </li>
+            <li>
+                <a href="#contato" class="menu-link">Contato</a>
+            </li>
+        </ul>
+    </nav>
+
+    <main id="inicio" class="cabecalho"> <!--Tipo uma div, o principal-->
+        <div>
+            <img src="aleimg.jpg" alt="Foto Alessandro" class="foto-perfil">
+            <h1>Alessandro Hitoshi Hirota</h1>
+            <p class="sub-titulo">Estudante TI </p>
+        </div>
+    </main>
+
+    <section id="sobre" class="sobre">
+        <h2 class="sobre-titulo">Sobre Mim</h2>
+        <div class="sobre-caixa">
+            <p class="sobre-paragrafo">
+                Olá!
+                Meu nome é Alessandro Hitoshi Hirota e sou estudante de Tecnologia da Informação na UNOESTE –
+                Universidade do Oeste Paulista, em Presidente Prudente. Tenho grande interesse na área de programação,
+                onde busco constantemente explorar diferentes linguagens e enfrentar desafios que ampliem meus
+                conhecimentos e habilidades.
+
+                Para mim, programar vai muito além de escrever linhas de código: trata-se de criar soluções inovadoras,
+                transformar ideias em realidade e enxergar cada problema como uma oportunidade de aprendizado e
+                evolução.
+
+                Além do campo acadêmico e profissional, possuo interesses pessoais que fazem parte da minha identidade.
+                Gosto de praticar esportes, especialmente jogar futebol, e sou torcedor do São Paulo Futebol Clube. No
+                lazer digital, tenho afinidade com jogos eletrônicos, entre eles Free Fire e Valorant, que contribuem
+                para desenvolver meu raciocínio rápido, trabalho em equipe e tomada de decisão estratégica.
+            </p>
+        </div>
+    </section>
+
+    <section id="sobre" class="form">
+        <h2>Formação Acadêmica e Cursos</h2>
+        <table>
+            <tr>
+                <th>Curso</th>
+                <th>Instituição</th>
+                <th>Ano</th>
+            </tr>
+            <tr>
+                <td>Ensino Médio</td>
+                <td>ESQUEMA ÚNICO</td>
+                <td>2024</td>
+            </tr>
+            <tr>
+                <td>BSI</td>
+                <td>FIPP / Unoeste</td>
+                <td>Cursando</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="projetos" class="projetos">
+        <h2 class="projetos-titulo">Meus Projetos</h2>
+        <div class="projetos-caixa">
+            <div class="projetos-card">
+                <img src="Forca .png" class="projetos-imagem">
+                <div class="caixa-textos">
+                    <h3 class="info-projetos">Jogo da Forca-python</h3>
+                    <p class="paragrafo-projetos">Este projeto recria o clássico jogo da forca, onde o objetivo é adivinhar a palavra secreta antes que todas as tentativas se esgotem. O site conta com uma interface simples e intuitiva, letras interativas e um sistema de feedback visual que deixa a experiência divertida e desafiadora.</p>
+                </div>
+            </div>
+
+            <div class="projetos-card">
+                <img src="imgprojetosp.png" class="projetos-imagem">
+                <div class="info-projetos">
+                    <h3 class="info-projetos">História do Tricolor Paulista</h3>
+                    <p class="paragrafo-projetos">Este site foi criado como uma homenagem ao São Paulo Futebol Clube, apresentando sua história, principais conquistas e uma galeria de imagens que representa a paixão tricolor. A página é organizada em seções modernas e atrativas, transmitindo a grandeza e a tradição do clube de forma clara e envolvente.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <br><br>
+
+    <section id="contato" class="contatos">
+        <h2 class="contatos-titulo">Contatos</h2>
+        <form class="formulario" id="formulario">
+            <div class="grupo-form">
+                <input placeholder="Nome" class="campo-form">
+            </div>
+            <div class="grupo-form">
+                <textarea placeholder="Digite sua Mensagem" class="campo-form"></textarea>
+            </div>
+            
+            <button type="submit" class="botao-form">Enviar</button>
+        </form>
+    </section>
+
+</body>
+
+</html>
